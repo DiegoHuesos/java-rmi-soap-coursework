@@ -15,8 +15,8 @@ These labs cover distributed systems and Java web development, including Java Re
 Use Windows PowerShell and JDK 8 on your PATH. The SOAP example uses `wsimport` and JAX-WS from that JDK. Run the following from the repository root after cloning.
 
 ```powershell
-git clone https://github.com/DiegoHuesos/java-rmi-soap-labs.git
-Set-Location java-rmi-soap-labs
+git clone https://github.com/DiegoHuesos/java-rmi-soap-coursework.git
+Set-Location java-rmi-soap-coursework
 javac -version
 $build = Join-Path $env:TEMP 'ecommerce-coursework'
 New-Item -ItemType Directory -Force -Path "$build/rmi","$build/soap" | Out-Null
