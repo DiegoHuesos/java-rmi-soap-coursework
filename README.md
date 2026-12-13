@@ -1,6 +1,6 @@
-# E-Commerce Systems Coursework
+# Java RMI and SOAP Labs
 
-Java exercises for the E-Commerce Systems course taught by Rafael Gamboa. The labs introduce Java Remote Method Invocation (RMI) and SOAP web services. The [E-Commerce Final Project](https://github.com/DiegoHuesos/java-ee-online-bookstore-project) builds on these exercises with an online bookstore, inventory, payments, and shipping.
+These labs cover distributed systems and Java web development, including Java Remote Method Invocation (RMI), JSP, JAX-WS SOAP services, and coordinated load testing. I completed them for **Sistemas de Comercio Electrónico** at **ITAM**, taught by **Maestro Rafael Gamboa**. The [E-Commerce Final Project](https://github.com/DiegoHuesos/java-ee-online-bookstore-project) builds on these exercises with an online bookstore, inventory, payments, and shipping.
 
 | Exercise | What it demonstrates |
 | --- | --- |
@@ -15,8 +15,8 @@ Java exercises for the E-Commerce Systems course taught by Rafael Gamboa. The la
 Use Windows PowerShell and JDK 8 on your PATH. The SOAP example uses `wsimport` and JAX-WS from that JDK. Run the following from the repository root after cloning.
 
 ```powershell
-git clone https://github.com/DiegoHuesos/java-ecommerce-coursework.git
-Set-Location java-ecommerce-coursework
+git clone https://github.com/DiegoHuesos/java-rmi-soap-labs.git
+Set-Location java-rmi-soap-labs
 javac -version
 $build = Join-Path $env:TEMP 'ecommerce-coursework'
 New-Item -ItemType Directory -Force -Path "$build/rmi","$build/soap" | Out-Null
